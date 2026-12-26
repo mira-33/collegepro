@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CollegePro - College Management System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Login / Register -->
+  <section id="auth">
+    <div class="auth-box">
+      <h1>🎓 CollegePro</h1>
+      <p id="authText">Sign in to manage your college.</p>
+      <form id="authForm">
+        <input id="nameInput" placeholder="Full name" hidden>
+        <input id="emailInput" type="email" placeholder="Email" required>
+        <input id="passInput" type="password" placeholder="Password (min 6 characters)" minlength="6" required>
+        <button class="btn" id="authBtn">Log in</button>
+      </form>
+      <p class="error" id="authError" role="alert"></p>
+      <button class="link" id="authSwitch" type="button">New here? Create an account</button>
+    </div>
+  </section>
+
+  <!-- Application -->
+  <div id="app" hidden>
+    <aside id="sidebar">
+      <div class="brand">🎓 CollegePro</div>
+      <nav id="nav"></nav>
+    </aside>
+    <main>
+      <header>
+        <button id="menuBtn" class="icon" aria-label="Open menu">☰</button>
+        <h2 id="title">Dashboard</h2>
+        <span id="user"></span>
+        <button id="themeBtn" class="icon" aria-label="Toggle dark mode">🌙</button>
+        <button id="logoutBtn" class="btn small">Log out</button>
+      </header>
+      <div id="content"></div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
